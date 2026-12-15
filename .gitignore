@@ -1,0 +1,15 @@
+# Enthält den API-Schlüssel - niemals committen
+kommentar_downloader_settings.json
+# Heruntergeladene Kommentare (enthalten Namen Dritter)
+*.txt
+*.csv
+!requirements*.txt
+# Build-Ausgaben
+build/
+dist/
+output/
+*.spec
+*.exe
+.idea/
+__pycache__/
+.pytest_cache/
